@@ -4,7 +4,7 @@ Ridgeline Industrial Supply (fictional) is a US distributor of industrial parts:
 
 ## Repository
 
-https://github.com/nadiaayaz/Ridgeline_Industrial_Supply
+https://github.com/nadiaayaz/FullStack-Ridgeline-Industrial-Supply
 
 ## How to Run
 
