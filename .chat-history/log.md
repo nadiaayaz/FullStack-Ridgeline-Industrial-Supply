@@ -1,0 +1,5 @@
+---
+- timestamp: "2026-12-03T22:19:19Z"
+- user_prompt: "/Users/dev/Desktop/Assessment/ridgeline-quote-desk-data-pack/ai_logging_prompt.txt"
+- assistant_response_summary: "Read ai_logging_prompt.txt and followed its instructions: created a project-level CLAUDE.md that tells Claude Code to read .chat-history/log.md at the start of each session and append one entry after every response, using the fixed timestamp/user_prompt/assistant_response_summary/files_affected format. The rules are append-only, silent, precise files_affected and secrets replaced with ***. Created .chat-history/log.md with this first entry. Confirmed check_submission.py expects a non-empty .chat-history/ directory."
+- files_affected: "CLAUDE.md, .chat-history/log.md"
