@@ -1,0 +1,95 @@
+{
+  "rfq_id": "rfq_06_messy",
+  "customer_id": "C1008",
+  "customer_name": "Granite Peak Mining",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)",
+      "quantity": 300,
+      "unit": null,
+      "ridgeline_part_number": "RL142504",
+      "match_method": "description",
+      "confidence": 0.9,
+      "needs_review": true,
+      "flags": [
+        "unit_unclear"
+      ],
+      "note": "customer note: we usually get boxes; quantity 300 has no unit and RL142504 is sold per box of 100; if that is 300 pieces, quote 3 BX"
+    },
+    {
+      "line": 2,
+      "as_written": "nitrile gloves L - a few boxes",
+      "quantity": null,
+      "unit": "BX",
+      "ridgeline_part_number": "RL153354",
+      "match_method": "description",
+      "confidence": 0.76,
+      "needs_review": true,
+      "flags": [
+        "quantity_unclear",
+        "low_confidence"
+      ],
+      "note": "quantity given as 'a few boxes'; description fits several products; only RL153354 is sold per BX as the customer asked, unlike RL131850 (sold per PR)"
+    },
+    {
+      "line": 3,
+      "as_written": "NF-778812 x 4 (whatever you have thats equivalent)",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "ambiguous_substitution",
+        "needs_human_review"
+      ],
+      "note": "customer note: whatever you have thats equivalent; customer will accept a substitute ('whatever you have') without saying which; a person must choose an equivalent and confirm it with the customer; NF-778812 (Northfield Supply part number) not in the cross-reference; part number not recognised and no description"
+    },
+    {
+      "line": 4,
+      "as_written": "6205 bearings sealed qty 24",
+      "quantity": 24,
+      "unit": "EA",
+      "ridgeline_part_number": "RL104165",
+      "match_method": "description",
+      "confidence": 0.86,
+      "needs_review": true,
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "line": 5,
+      "as_written": "forklift tires 18x7-8 x4",
+      "quantity": 4,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "not_carried"
+      ],
+      "note": "no catalogue product is a plausible match"
+    },
+    {
+      "line": 6,
+      "as_written": "o-rings 214 buna",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": "RL165909",
+      "match_method": "description",
+      "confidence": 0.9,
+      "needs_review": true,
+      "flags": [
+        "quantity_missing"
+      ],
+      "note": "no quantity given"
+    }
+  ],
+  "non_item_rows": [
+    "need asap for the crusher rebuild:"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "rfq_id": "rfq_05_forwarded_chain",
+  "customer_id": "C1009",
+  "customer_name": "Lakeshore Foods",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "5 HP TEFC motor, 1800 rpm, 3 phase - qty 2",
+      "quantity": 2,
+      "unit": "EA",
+      "ridgeline_part_number": "RL110322",
+      "match_method": "description",
+      "confidence": 0.87,
+      "needs_review": true,
+      "flags": [
+        "amended",
+        "low_confidence"
+      ],
+      "note": "updated per later message from Rick Dawson: 'Nina - make the motor 5HP not 3, the 3 won't handle the new mixer.'; originally requested: '3 HP TEFC motor, 1800 rpm, 3 phase - qty 2'"
+    },
+    {
+      "line": 2,
+      "as_written": "2\" flange gaskets 150# - qty 40",
+      "quantity": 40,
+      "unit": "EA",
+      "ridgeline_part_number": "RL118373",
+      "match_method": "description",
+      "confidence": 0.89,
+      "needs_review": true,
+      "flags": [
+        "amended",
+        "low_confidence"
+      ],
+      "note": "updated per later message from Rick Dawson: 'And bump the gaskets to 40, we're doing both lines.'; originally requested: '2\" flange gaskets 150# - qty 20'"
+    },
+    {
+      "line": 3,
+      "as_written": "food grade grease cartridges - 3 cases",
+      "quantity": 3,
+      "unit": "CS",
+      "ridgeline_part_number": "RL184696",
+      "match_method": "description",
+      "confidence": 0.89,
+      "needs_review": true,
+      "flags": [
+        "low_confidence"
+      ],
+      "note": "kept as originally requested; confirmed by Rick Dawson: 'Grease is fine as is.'"
+    }
+  ],
+  "non_item_rows": []
+}
